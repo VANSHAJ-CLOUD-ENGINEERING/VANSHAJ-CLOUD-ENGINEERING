@@ -306,7 +306,7 @@
                                         <span>starred Aug 10 2026</span>
                                     </div>
                                 </div>
-                                <div class="field description">Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.</div>
+                                <div class="field description">Open-source local-first desktop AI workspace. Let Claude Code, Codex, Antigravity, and other agents search and work with your local PDFs, Office docs, and Markdown.</div>
                                 <div class="field infos">
                                     <div class="language">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -459,7 +459,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 21 Dec 2026, 13:48:32 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 22 Dec 2026, 13:52:23 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
